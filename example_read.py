@@ -1,6 +1,6 @@
 from savedata import SaveData
 
-sd=SaveData("config.json")
+sd=SaveData("config.dat")
 sd.load()
 number=sd.read("number")
 code=sd.read("code")
